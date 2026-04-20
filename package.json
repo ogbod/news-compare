@@ -9,12 +9,12 @@
     "lint": "next lint",
     "fetch:local": "tsx --env-file=.env.local scripts/run-pipeline.ts"
   },
-  "dependencies": {
+"dependencies": {
     "@anthropic-ai/sdk": "^0.30.0",
-    "next": "15.0.3",
+    "next": "^15.1.0",
     "openai": "^4.73.0",
-    "react": "19.0.0",
-    "react-dom": "19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
     "rss-parser": "^3.13.0"
   },
   "devDependencies": {
